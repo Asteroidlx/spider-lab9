@@ -1,0 +1,8 @@
+PS C:\Users\19737\Desktop\工作区\spider_lab9> python task1_locator_practice.py
+旧选择器 #kw 的 count： 1 是否可见： False
+CSS 命中： 1 是否可见： True
+XPath 命中： 1
+语义化命中： 1
+批量命中： 71
+前5 个文本： ['新闻', 'hao123', '地图', '贴吧', '视频']
+定位器可用性检查（count>0 且唯一）： True

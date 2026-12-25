@@ -1,0 +1,7 @@
+PS C:\Users\19737\Desktop\工作区\spider_lab9> python task3_form_interaction.py
+输入框值： zhangsan
+下拉选中值： shanghai
+下拉选中文本： 上海
+复选框状态： True
+提交结果： 欢迎，zhangsan！你选择的城市是：上海，协议已勾选：true
+页面截图： form_demo_filled.png
